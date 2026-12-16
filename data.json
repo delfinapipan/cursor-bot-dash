@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T13:37:48.485Z",
+  "lastUpdated": "2026-12-16T08:18:40.409Z",
   "squads": {
     "SQZB": {
       "sprints": [],
@@ -213,7 +213,15 @@
           "startDate": "2026-12-01T18:47:09.364Z",
           "endDate": "2026-12-14T18:10:09.000Z",
           "botCount": 4,
-          "totalCount": 75
+          "totalCount": 82
+        },
+        {
+          "id": 6885,
+          "name": "Dolphin 83",
+          "startDate": "2026-12-15T14:47:52.609Z",
+          "endDate": "2026-12-28T14:10:47.000Z",
+          "botCount": 0,
+          "totalCount": 55
         }
       ],
       "error": null
