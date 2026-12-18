@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T11:53:18.865Z",
+  "lastUpdated": "2026-12-18T17:16:11.488Z",
   "squads": {
     "SQZB": {
       "sprints": [],
@@ -213,7 +213,7 @@
           "startDate": "2026-12-01T18:47:09.364Z",
           "endDate": "2026-12-14T18:10:09.000Z",
           "botCount": 4,
-          "totalCount": 85
+          "totalCount": 86
         },
         {
           "id": 6885,
@@ -221,7 +221,7 @@
           "startDate": "2026-12-15T14:47:52.609Z",
           "endDate": "2026-12-28T14:10:47.000Z",
           "botCount": 0,
-          "totalCount": 66
+          "totalCount": 74
         }
       ],
       "error": null
